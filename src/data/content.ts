@@ -277,12 +277,10 @@ export const finale = {
   kicker: "one last page",
   title: `My letter to ${site.recipient}`,
   paragraphs: [
-    [
-      "Agar tum yeh padh rahi ho, toh iska matlab hai ki tum mere banaye hue har chhote se room ko explore karte hue end tak pahunch gayi ho. Thank you, itna aage tak mere saath rehne ke liye. ❤️",
-      "Main chahta tha ki tumhara birthday ek aise gift jaisa feel ho jise tum sambhal kar rakh sako, na ki ek aise card ki tarah jo kuch der baad kho jaaye. Tum meri favourite person ho, jiska birthday celebrate karna mere liye sabse special hai.",
-      "Thank you tumhari us pyaari si hasi ke liye, hamesha mere saath rehne ke liye, aur meri ordinary si life ko itna beautiful banane ke liye. Meri wish hai ki yeh saal tumhare liye dher saari khushiyan, sukoon, pyaar aur kuch aise surprises lekar aaye jo tumhari tarah hi special hon.",
-      "Happy Birthday, meri Zakhi! ❤️ Main tumse bahut pyaar karta hoon. Hamesha!"
-    ]
+    "Agar tum yeh padh rahi ho, toh iska matlab hai ki tum mere banaye hue har chhote se room ko explore karte hue end tak pahunch gayi ho. Thank you, itna aage tak mere saath rehne ke liye. ❤️",
+    "Main chahta tha ki tumhara birthday ek aise gift jaisa feel ho jise tum sambhal kar rakh sako, na ki ek aise card ki tarah jo kuch der baad kho jaaye. Tum meri favourite person ho, jiska birthday celebrate karna mere liye sabse special hai.",
+    "Thank you tumhari us pyaari si hasi ke liye, hamesha mere saath rehne ke liye, aur meri ordinary si life ko itna beautiful banane ke liye. Meri wish hai ki yeh saal tumhare liye dher saari khushiyan, sukoon, pyaar aur kuch aise surprises lekar aaye jo tumhari tarah hi special hon.",
+    "Happy Birthday, meri Zakhi! ❤️ Main tumse bahut pyaar karta hoon. Hamesha!"
   ],
   signature: site.sender,
   replay: "Replay the surprise",
