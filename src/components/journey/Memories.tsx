@@ -6,10 +6,11 @@ export function Memories() {
     <div className="py-4 sm:py-8">
       <div className="mx-auto max-w-2xl text-center">
         <p className="font-script text-3xl text-rose-600">our scrapbook</p>
-        <h1 className="mt-2 font-display text-4xl text-ink sm:text-5xl">Three frames</h1>
-        <p className="mt-4 text-muted">
-          These are waiting for real photographs. Swap the files, then update the captions in
-          the content file.
+        <h2 className="mt-2 font-display text-4xl font-bold tracking-tight text-rose-900 sm:text-5xl">
+          Memories from our journey
+        </h2>
+        <p className="mt-4 text-lg text-muted">
+          A collection of moments that have defined our journey together, captured in photographs and memories.
         </p>
       </div>
       <div className="mt-8 grid gap-5 md:grid-cols-3">
