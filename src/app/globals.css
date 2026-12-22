@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-blush: #fff5f6;
+  --color-cream: #fffaf6;
+  --color-rose: #e11d48;
+  --color-rose-deep: #9f1239;
+  --color-gold: #b08968;
+  --color-ink: #4a2432;
+  --color-muted: #8d5b68;
+  --font-sans: var(--font-dm), "Segoe UI", sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-script: var(--font-dancing), "Segoe Script", cursive;
+}
+
+@utility gift-card {
+  border-radius: 1.75rem;
+  border: 1px solid color-mix(in srgb, white 72%, #fecdd3);
+  background: color-mix(in srgb, white 78%, transparent);
+  box-shadow: 0 18px 50px rgba(190, 70, 100, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+@utility pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+@utility pill-primary {
+  background-image: linear-gradient(135deg, #fb7185, #e11d48);
+  color: white;
+  box-shadow: 0 10px 24px rgba(225, 29, 72, 0.28);
+}
+
+@utility pill-ghost {
+  border: 1px solid color-mix(in srgb, #e11d48 18%, white);
+  background: color-mix(in srgb, white 70%, transparent);
+  color: var(--color-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 12% -10%, rgba(251, 113, 133, 0.38), transparent 36%),
+    radial-gradient(circle at 100% 0%, rgba(244, 196, 160, 0.45), transparent 32%),
+    radial-gradient(circle at 80% 100%, rgba(251, 113, 133, 0.18), transparent 34%),
+    linear-gradient(180deg, #fff8f5 0%, #ffe9ee 100%);
+  color: var(--color-ink);
+}
+
+::selection {
+  background: #fecdd3;
+  color: #4a2432;
+}
+
+:focus-visible {
+  outline: 2px solid #e11d48;
+  outline-offset: 3px;
+}
+
+.heart-float {
+  animation: heart-float linear infinite;
+}
+
+.flame {
+  width: 14px;
+  height: 24px;
+  border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(circle at 50% 80%, #fff6d0, #ffb703 42%, #fb7185 78%, transparent 80%);
+  transform-origin: center bottom;
+  animation: flicker 0.28s infinite alternate;
+}
+
+.flame-out {
+  animation: none;
+  transform: scale(0.2);
+  opacity: 0;
+  transition:
+    transform 0.45s ease,
+    opacity 0.45s ease;
+}
+
+@keyframes heart-float {
+  0% {
+    transform: translateY(12vh) scale(0.9);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(-105vh) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes flicker {
+  from {
+    transform: scale(1) rotate(-3deg);
+  }
+  to {
+    transform: scale(1.08, 0.9) rotate(3deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .heart-float,
+  .flame {
+    animation: none;
+  }
+}
