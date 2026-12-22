@@ -8,6 +8,7 @@ export function Finale({ onReplay }: { onReplay: () => void }) {
         <p className="font-script text-3xl text-rose-600">
           {finale.kicker}
         </p>
+
         <h1 className="mt-2 font-display text-4xl text-ink sm:text-5xl">
           {finale.title}
         </h1>
@@ -16,7 +17,9 @@ export function Finale({ onReplay }: { onReplay: () => void }) {
       <article className="gift-card mt-8 px-6 py-8 sm:px-10">
         <div className="space-y-4 text-base leading-8">
           {finale.paragraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
+            <p key={`finale-paragraph-${index}`}>
+              {paragraph}
+            </p>
           ))}
         </div>
 
@@ -24,6 +27,7 @@ export function Finale({ onReplay }: { onReplay: () => void }) {
           <p className="text-xs font-semibold tracking-[0.18em] text-gold uppercase">
             With love
           </p>
+
           <p className="font-script text-5xl text-rose-700">
             {finale.signature}
           </p>
