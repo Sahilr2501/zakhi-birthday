@@ -111,7 +111,7 @@ export const memories: Memory[] = [
     src: "/images/memories/favorite-frame.jpg",
     alt: "Soft pink placeholder for a favorite photo of Zakhi and Sahil",
     title: "Our favorite frame",
-    caption: "Replace this with a photo you both love.",
+    caption: "A photo that makes me smile every time I see it.",
     placeholder: true,
   },
   {
@@ -119,7 +119,7 @@ export const memories: Memory[] = [
     src: "/images/memories/kept-smile.jpg",
     alt: "Rose and cream placeholder for a photo of Zakhi smiling",
     title: "A smile I kept",
-    caption: "Drop in the picture that still makes Sahil grin.",
+    caption: "The most beautiful smile I've ever seen.",
     placeholder: true,
   },
   {
@@ -127,7 +127,7 @@ export const memories: Memory[] = [
     src: "/images/memories/somewhere.jpg",
     alt: "Blush night-sky placeholder for a photo of a place you shared",
     title: "Somewhere we belong",
-    caption: "A street, a room, a trip — any place that feels like yours.",
+    caption: "A place that will always feel like ours.",
     placeholder: true,
   },
   {
@@ -135,7 +135,7 @@ export const memories: Memory[] = [
     src: "/images/memories/little-moments.jpg",
     alt: "Romantic placeholder for a collection of little moments together",
     title: "Little moments, big memories",
-    caption: "The smallest moments with you become my favourite memories.",
+    caption: "Every little moment with you is a memory I cherish.",
     placeholder: true,
   },
   {
@@ -143,7 +143,7 @@ export const memories: Memory[] = [
     src: "/images/memories/together.jpg",
     alt: "Blush pink placeholder for a couple's photo together",
     title: "Better together",
-    caption: "Every picture feels special because you're in it.",
+    caption: "Every moment with you is better than the last.",
     placeholder: true,
   },
   {
@@ -151,7 +151,7 @@ export const memories: Memory[] = [
     src: "/images/memories/forever-us.jpg",
     alt: "Romantic sunset placeholder for a special memory together",
     title: "A little forever",
-    caption: "One more memory to keep close to my heart, Zakhi.",
+    caption: "A memory that feels like it will last forever.",
     placeholder: true,
   },
 ];
